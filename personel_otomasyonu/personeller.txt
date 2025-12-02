@@ -1,0 +1,3 @@
+101 T.C. 20010011063 Durali Asan 2001-03-20 Erkek Bekar 0 1 15500
+102 Yabanci 20010011000 Barbara Liskov 1939-11-07 Kadin Evli 1 65 210000
+105 T.C. 98765432101 hasan hüseyin 1980-12-31 Erkek Evli 3 6 25000
